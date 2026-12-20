@@ -117,8 +117,8 @@
     "description": "Thuiswedstrijd",
     "venue": "Sportcentrum De Raes (Sporthal Heers)",
     "home": true,
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 5,
+    "awayScore": 6
   },
   {
     "id": "2027-01-04-bih",
@@ -128,8 +128,8 @@
     "description": "Uitwedstrijd",
     "venue": "Sporthal Borgloon",
     "home": false,
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 10,
+    "awayScore": 0
   },
   {
     "id": "2027-01-11-chaussee",
